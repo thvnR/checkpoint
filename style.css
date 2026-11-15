@@ -1,0 +1,335 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+        --fundo: #000000; 
+        --painel: #381414a0; 
+        --texto: #d8d8d890; 
+        --suave: #f8de8890; 
+        --destaque: #f3ee6ad8; }
+
+* {  
+        box-sizing: border-box; 
+     
+      }
+
+html { 
+  scroll-behavior: smooth; 
+   
+}
+
+body { margin: 0; 
+       background: var(--fundo);
+       color: var(--texto); 
+       font-family: 'DM Sans', sans-serif; 
+      }
+
+a {
+   color: inherit; 
+   text-decoration: none; 
+  }
+
+.topo { 
+        min-height: 78px; 
+        padding: 0 8%; 
+        display: flex; 
+        align-items: center; 
+        justify-content: space-between; 
+        border-bottom: 1px solid #fff202ce; 
+      }
+
+.logo {
+        font: 700 1.25rem 'Space Grotesk', sans-serif; 
+        letter-spacing: 1px; 
+      }
+
+.logo span, .hero h1 span, .cabecalho-pagina h1 span {
+        color: var(--destaque);
+       }
+
+nav { 
+       display: flex; 
+       gap: 30px; 
+       color: var(--suave); 
+       font-size: .90rem; 
+      }
+
+nav a:hover, nav a.ativo, .link-seta {
+      color: var(--destaque);
+     }
+
+.hero { 
+      padding: 85px 8%; 
+      min-height: 490px; 
+      display: grid; 
+      grid-template-columns: 1.2fr .8fr; 
+      align-items: center; 
+      gap: 50px; 
+      background: radial-gradient(ellipse at 78% 45%, #350101 0%, transparent 38%); 
+    }
+
+.etiqueta { 
+      color: var(--destaque); 
+      font-size: .72rem; 
+      font-weight: 700; 
+      letter-spacing: 5px; 
+    }
+
+h1, h2, h3 { 
+      font-family: 'Space Grotesk', sans-serif; 
+    }
+
+.hero h1 { 
+      margin: 18px 0; 
+      font-size: clamp(2.5rem, 5vw, 4.5rem); 
+      line-height: 1.05; 
+    }
+
+.introducao { 
+      max-width: 520px; 
+      color: var(--suave); 
+      line-height: 1.8; 
+    }
+
+.botao { 
+      display: inline-block; 
+      margin-top: 22px; 
+      padding: 14px 22px; 
+      border-radius: 6px; 
+      background: var(--destaque); 
+      color: #271e1e; 
+      font-weight: 700; 
+      transition: transform .3s, box-shadow .2s; 
+    }
+
+.botao:hover { 
+    transform: translateY(-2px); 
+    box-shadow: 0 8px 28px #f36a6a35; 
+    }
+
+.hero-destaque { 
+    min-height: 280px; 
+    display: grid; 
+    place-items: center; 
+    border: 1px solid #f36a6a55; 
+    border-radius: 18px; 
+    background: linear-gradient(140deg, #3d2626, #2a1717 55%, #412c2c); 
+    box-shadow: 18px 18px 0 #f36a6a12; 
+  }
+
+.hero-destaque span { 
+    font: 700 clamp(2rem, 5vw, 4rem) 'Space Grotesk', sans-serif;
+    letter-spacing: 5px;  
+    color: #ffea006e;  
+    transform: rotate(-8deg); 
+    text-shadow: 0 0 18px #ffea00d7;
+  }
+
+.secao { 
+    padding: 55px 8% 85px; 
+  }
+
+.titulo-secao { 
+    display: flex;  
+    justify-content: space-between; 
+    align-items: end; 
+    margin-bottom: 28px; 
+  }
+
+.titulo-secao h2, .sobre h2 {  
+    margin: 8px 0 0;  
+    font-size: 2rem; 
+  }
+
+.grade-jogos { 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 22px; 
+  }
+
+.card-jogo {  
+    overflow: hidden; 
+    border: 1px solid #ffffff12;  
+    border-radius: 12px; 
+    background: var(--painel); 
+    transition: transform .2s, border-color .2s; 
+  }
+
+.card-jogo:hover { 
+    transform: translateY(-5px); 
+    border-color: #a6f36a77; 
+}
+
+.capa { 
+    min-height: 190px;  
+    display: flex; 
+    align-items: end; 
+    padding: 16px; 
+    background-size: cover; 
+    background-position: center; 
+  }
+
+.capa span { 
+    padding: 6px 9px; 
+    border-radius: 4px; 
+    background: #0d1017c9; 
+    color: var(--destaque); 
+    font-size: .65rem; 
+    font-weight: 700; 
+    letter-spacing: 1px; 
+  }
+
+.capa-principal {  
+    width: 100%;
+    height: 100%;;
+    border: 2px solid #fff200d7;
+    border-radius: 8px;
+  }
+
+.capa-elden { 
+    background-color:#82020295;
+  }
+.capa-hades { 
+   background-color:#82020295;
+  }
+
+.capa-cyber { 
+    background-color:#82020295;
+  }
+
+.capa-dark {  
+    background-color:#82020295;
+  }
+
+.capa-hollow { 
+    background-color:#82020295;
+  }
+
+.capa-sekiro {  
+   background-color:#82020295;
+  }
+
+.info-jogo {
+    padding: 17px; 
+  }
+
+.info-jogo h3 {
+   margin: 0 0 7px; 
+   font-size: 1.15rem; 
+  }
+
+.info-jogo p {
+   margin: 0 0 13px; 
+   color: var(--suave); 
+   font-size: .88rem; 
+  }
+
+.nota { 
+   color: var(--destaque); 
+   font-size: .85rem; 
+   font-weight: 700; 
+  }
+
+.sobre {
+   margin: 0 8% 80px; 
+   padding: 38px; 
+   max-width: 850px; 
+   border-left: 3px solid var(--destaque); 
+   background: var(--painel); 
+  }
+
+.sobre > p:last-child {
+   max-width: 680px; 
+   color: var(--suave); 
+   line-height: 1.8; 
+  }
+
+.pagina-catalogo {
+   min-height: 75vh; 
+  }
+
+.cabecalho-pagina {
+   padding: 75px 8% 20px; 
+  }
+
+.cabecalho-pagina h1 {
+   margin: 12px 0; 
+   font-size: clamp(2.5rem, 5vw, 4rem); 
+  }
+
+.cabecalho-pagina > p:last-child {
+   color: var(--suave); 
+  }
+
+footer {
+   padding: 28px 8%; display: flex; 
+   justify-content: space-between; 
+   align-items: center; 
+   border-top: 1px solid #97181812; 
+   color: var(--suave); 
+   font-size: .85rem; 
+  }
+
+footer p {
+   margin: 0; 
+  }
+
+@media (max-width: 760px) 
+{
+  .topo { 
+     padding: 20px 6%; 
+     align-items: flex-start;  
+     gap: 18px; 
+     flex-direction: column;
+     }
+  nav {
+     gap: 20px;
+     }
+  .hero {
+     padding: 60px 6%; 
+     grid-template-columns: 1fr;
+     }
+  .hero-destaque {
+     min-height: 190px;
+     }
+  .secao {
+     padding: 40px 6% 60px;
+     }
+  .grade-jogos {
+     grid-template-columns: repeat(2, 1fr); 
+     gap: 14px;
+     }
+  .capa {
+     min-height: 150px; 
+    }
+  .sobre {
+     margin: 0 6% 60px;
+     padding: 25px; 
+    }
+  .cabecalho-pagina {
+     padding: 55px 6% 10px;
+     }
+  footer {
+     padding: 25px 6%; 
+    }
+}
+
+@media (max-width: 480px) {
+  .grade-jogos { 
+    grid-template-columns: 1fr; 
+  }
+  .titulo-secao {
+     align-items: flex-start; 
+     gap: 12px; 
+     flex-direction: column; 
+    }
+  footer {
+     align-items: flex-start; 
+     gap: 12px; 
+     flex-direction: column; 
+    } 
+  }
+  .painel-eldenring {
+    position: center;
+
+    
+  }
