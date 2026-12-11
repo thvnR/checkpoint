@@ -333,3 +333,84 @@ footer p {
 
     
   }
+
+/* BARRA DE PESQUISA */
+
+#pesquisa {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px 18px;
+
+    background-color: #151515;
+    color: white;
+
+    border: 1px solid #75651e;
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+/* QUANDO CLICAR NA PESQUISA */
+
+#pesquisa:focus {
+    border-color: #d6c34e;
+    box-shadow: 0 0 8px #d6c34e55;
+}
+
+/* BOTÃO DE LIMPAR */
+
+#limpar {
+    padding: 12px 18px;
+
+    background-color: #251010;
+    color: #d6c34e;
+
+    border: 1px solid #75651e;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+#limpar:hover {
+    background-color: #75651e;
+    color: white;
+}
+
+/* ÁREA DE PESQUISA */
+
+.area-pesquisa {
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+/* TÍTULO */
+
+.titulo-pesquisa {
+    color: #d6c34e;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+/* CAMPO DE PESQUISA */
+
+.campo-pesquisa {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 470px;
+}
+
+/* MENSAGEM */
+
+#mensagem {
+    color: #d6c34e;
+    margin-top: 15px;
+}

@@ -184,3 +184,27 @@ h1, h2, h3 {
   .hero-destaque {
      min-height: 190px;
      }}
+    .fim-capitulo {
+      padding: 35px 12% 80px; 
+      text-align: center;
+      border-top: 1px solid #fff202ce;
+      border-bottom: 1px solid #fff202ce;
+      background: linear-gradient(140deg, #3d2626, #2a1717 55%, #412c2c);
+      margin-top: 2px;
+      text-shadow: 0 0 18px #000000ce;
+     
+    }
+    .proximo-capitulo {
+      display: center;
+      margin-top: 20px;
+      padding: 12px 10px;
+      font-size: 1.05rem;
+      color: var(--destaque);
+      border: 1px solid #fff202ce;
+      border-radius: 8px;
+      text-autospace: center;
+      background: linear-gradient(140deg, #3d2626, #2a1717 55%, #412c2c);
+      box-shadow: 0 4px 12px #f36a6a35;
+
+    }
+

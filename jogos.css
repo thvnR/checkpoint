@@ -149,4 +149,71 @@ nav {
     border-radius: 12px;
      background: radial-gradient(ellipse at 100% 20%, #350101 0%, transparent 53%);
   }
- 
+/* AVALIAÇÃO POR ESTRELAS */
+
+.avaliacoes {
+    padding: 35px 8% 55px;
+}
+
+.avaliacao-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.avaliacao-cabecalho h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.avaliacao-cabecalho span {
+    color: var(--suave);
+    font-size: .8rem;
+}
+
+.avaliacao-estrelas {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.media-leitores strong {
+    font-size: 2rem;
+    color: var(--destaque);
+}
+
+.media-leitores span {
+    color: var(--suave);
+}
+
+.estrelas {
+    display: flex;
+    gap: 5px;
+}
+
+.estrelas button {
+    border: none;
+    background: none;
+    color: #777;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: .2s;
+    padding: 0;
+}
+
+.estrelas button:hover {
+    transform: scale(1.2);
+}
+
+.estrelas button.selecionada {
+    color: var(--destaque);
+}
+
+#mensagem-avaliacao {
+    color: var(--suave);
+    font-size: .85rem;
+    margin: 0;
+}
