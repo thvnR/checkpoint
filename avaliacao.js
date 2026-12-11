@@ -1,4 +1,4 @@
-import { supabase } from '../supabase.js'
+import { supabase } from './supabase.js'
 
 // Elementos da página
 const estrelas = document.querySelectorAll("#estrelas button");
