@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+
+:root {
+        --fundo: #000000; 
+        --painel: #381414a0; 
+        --texto: #d8d8d890; 
+        --suave: #f8de8890; 
+        --destaque: #f3ee6ad8; }
+
+
+* {
+   box-sizing: border-box; 
+}
+html { 
+  scroll-behavior: smooth; 
+   
+}
+
+body { margin: 0; 
+       background: var(--fundo);
+       color: var(--texto); 
+       font-family: 'DM Sans', sans-serif; 
+      }
+a {
+   color: inherit;  
+   text-decoration: none;
+  
+  }
+.topo { 
+        min-height: 78px; 
+        padding: 0 8%; 
+        display: flex; 
+        align-items: center; 
+        justify-content: space-between; 
+        border-bottom: 1px solid #fff202ce; 
+      }
+
+.logo {
+        font: 700 1.25rem 'Space Grotesk', sans-serif; 
+        letter-spacing: 1px; 
+      }
+
+.logo span, .hero h1 span, .cabecalho-pagina h1 span {
+        color: var(--destaque);
+       }
+
+nav { 
+       display: flex; 
+       gap: 30px; 
+       color: var(--suave); 
+       font-size: .90rem; 
+      }
+.etiqueta { 
+      color: var(--destaque); 
+      font-size: .72rem; 
+      font-weight: 700; 
+      letter-spacing: 5px; 
+    }
+   
+.botao:hover { 
+    transform: translateY(-2px); 
+    box-shadow: 0 8px 28px #f36a6a35; 
+    }
+
+.hero-destaque { 
+    min-height: 280px; 
+    display: grid; 
+    place-items: center; 
+    border: 1px solid #f36a6a55; 
+    border-radius: 18px; 
+    background: linear-gradient(140deg, #3d2626, #2a1717 55%, #412c2c); 
+    box-shadow: 18px 18px 0 #f36a6a12; 
+  }
+
+.hero-destaque span { 
+    font: 700 clamp(2rem, 5vw, 4rem) 'Space Grotesk', sans-serif;
+    letter-spacing: 5px;  
+    color: #ffea006e;  
+    transform: rotate(-8deg); 
+    text-shadow: 0 0 18px #ffea00d7;
+  }
+
+.secao { 
+    padding: 55px 8% 85px; 
+  }
+
+.titulo-secao { 
+    display: flex;  
+    justify-content: space-between; 
+    align-items: end; 
+    margin-bottom: 28px; 
+  }
+
+.titulo-secao h2, .sobre h2 {  
+    margin: 8px 0 0;  
+    font-size: 2rem; 
+  }
+.cabecalho-pagina {
+   padding: 75px 8% 20px; 
+  }
+
+.cabecalho-pagina h1 {
+   margin: 12px 0; 
+   font-size: clamp(2.5rem, 5vw, 4rem); 
+  }
+
+.cabecalho-pagina > p:last-child {
+   color: var(--suave); 
+  }
+  span {
+    color: var(--destaque); 
+    font-size: .85rem; 
+    font-weight: 700; 
+  }
+  .menu-capitulos {
+    padding: 55px 8% 85px; 
+  }
+  .capitulos {
+    margin-bottom: 42px;
+    border: 1px solid #f36a6a55;
+    border-radius: 18px;
+    background: linear-gradient(150deg, #3d2626, #2a1717 55%, #412c2c);
+    box-shadow: 18px 18px 0 #f36a6a12;
+    border-left: 3px solid var(--destaque);
+    border-right: 3px solid var(--destaque);
+    width: 250px;
+  }
+  h3 {
+    margin: 12px 15px 12px;  
+    font-size: 1.25rem; 
+   
+    
+    
+  }
+  .capi {
+     margin: 12px 15px 12px;
+    
+  }
+  .painel-eldenring{
+    margin: 0 8% 80px; 
+    padding: 38px;
+    max-height: 168px;
+    max-width: 850px; 
+    border-left: 3px solid var(--destaque); 
+    border-right: 3px solid var(--destaque);
+    background: var(--painel); 
+    position: center;
+    border-radius: 12px;
+     background: radial-gradient(ellipse at 100% 20%, #350101 0%, transparent 53%);
+  }
+/* AVALIAÇÃO POR ESTRELAS */
+
+.avaliacoes {
+    padding: 35px 8% 55px;
+}
+
+.avaliacao-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.avaliacao-cabecalho h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.avaliacao-cabecalho span {
+    color: var(--suave);
+    font-size: .8rem;
+}
+
+.avaliacao-estrelas {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.media-leitores strong {
+    font-size: 2rem;
+    color: var(--destaque);
+}
+
+.media-leitores span {
+    color: var(--suave);
+}
+
+.estrelas {
+    display: flex;
+    gap: 5px;
+}
+
+.estrelas button {
+    border: none;
+    background: none;
+    color: #777;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: .2s;
+    padding: 0;
+}
+
+.estrelas button:hover {
+    transform: scale(1.2);
+}
+
+.estrelas button.selecionada {
+    color: var(--destaque);
+}
+
+#mensagem-avaliacao {
+    color: var(--suave);
+    font-size: .85rem;
+    margin: 0;
+}
