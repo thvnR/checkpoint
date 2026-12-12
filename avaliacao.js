@@ -12,6 +12,30 @@ const jogo = "elden-ring";
 // Guardar a nota escolhida
 let notaEscolhida = 0;
 
+// Identificar ou criar um leitor anônimo
+async function garantirLeitor() {
+
+    const { data: sessao, error: erroSessao } =
+        await supabase.auth.getSession();
+
+    if (erroSessao) {
+        throw erroSessao;
+    }
+
+    if (sessao.session?.user) {
+        return sessao.session.user;
+    }
+
+    const { data, error } =
+        await supabase.auth.signInAnonymously();
+
+    if (error) {
+        throw error;
+    }
+
+    return data.user;
+}
+
 // Carregar avaliações
 async function carregarAvaliacoes() {
 
@@ -62,13 +86,15 @@ estrelas.forEach(function(estrela) {
         const notaBanco = notaEscolhida * 2;
 
         // Identificar visitante
-        const { data: usuario, error: erroUsuario } =
-            await supabase.auth.getUser();
+let leitor;
 
-        if (erroUsuario || !usuario.user) {
-            mensagem.textContent = "Não foi possível identificar o leitor.";
-            return;
-        }
+try {
+    leitor = await garantirLeitor();
+} catch (erro) {
+    console.error("Erro ao identificar leitor:", erro);
+    mensagem.textContent = "Não foi possível identificar o leitor.";
+    return;
+}
 
         // Salvar avaliação
         const { error } = await supabase
@@ -76,7 +102,7 @@ estrelas.forEach(function(estrela) {
             .insert({
                 jogo: jogo,
                 nota: notaBanco,
-                leitor_id: usuario.user.id
+                leitor_id: leitor.id
             });
 
         if (error) {
@@ -100,15 +126,20 @@ estrelas.forEach(function(estrela) {
 // Buscar a avaliação que este leitor já fez
 async function buscarMinhaAvaliacao() {
 
-    const { data: usuario } = await supabase.auth.getUser();
+   let leitor;
 
-    if (!usuario.user) return;
+try {
+    leitor = await garantirLeitor();
+} catch (erro) {
+    console.error("Erro ao identificar leitor:", erro);
+    return;
+}
 
     const { data, error } = await supabase
         .from('avaliacoes')
         .select('nota')
         .eq('jogo', jogo)
-        .eq('leitor_id', usuario.user.id)
+        .eq('leitor_id', leitor.id)
         .maybeSingle();
 
     if (error) {
